@@ -25,6 +25,18 @@
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* ================= ARBOR+ DESIGN SYSTEM — warm sepia, off-white, deep-gold accents ================= */
+
+  #authModal .modal-card::before {
+    border: 1px solid #fffbdaab !important;
+    -webkit-mask-image: linear-gradient(135deg, #000, #0000 50%);
+    mask-image: linear-gradient(135deg, #4e4a06, #0000 50%);
+}
+
+  #authModal .modal-card::after {
+    border: 1px solid hsl(50.48deg 90% 60% / 37%) !important;
+    -webkit-mask-image: linear-gradient(135deg, #0000 50%, #000);
+    mask-image: linear-gradient(135deg, #0000 50%, #fffdbaab);
+}
 :root{
   --bg:#241B12;            /* page background */
   --bg-2:#2A2016;
