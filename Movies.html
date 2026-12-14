@@ -25,7 +25,11 @@
 <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
 /* ================= ARBOR+ DESIGN SYSTEM — warm sepia, off-white, deep-gold accents ================= */
-
+#authModal .field-input:focus {
+    border-color: hsl(57.19deg 90% 80%) !important;
+    box-shadow: 0 0 0 3px #fff09933 !important;
+}
+  
   #authModal .modal-card::before {
     border: 1px solid #fffbdaab !important;
     -webkit-mask-image: linear-gradient(135deg, #000, #0000 50%);
@@ -1839,7 +1843,7 @@ button.bx-red:active,button.bx-go:active,.btn-play:active,.gbtn:active{transform
 #authModal .field label,#authModal .hint,#authModal .auth-alt,#authModal .linklike{color:#fffc}
 #authModal .field-input{background:#0004;border-color:#fff3;color:#fff}#authModal .field-input:focus{border-color:hsl(178,90%,80%);box-shadow:0 0 0 3px #9ff3}
 #authModal .auth-tabs{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:0;padding:4px;border-radius:30px;background:#0004;border:0}
-#authModal .auth-tabs::before{content:"";position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:30px;background:linear-gradient(90deg,hsl(223,90%,60%),hsl(223,90%,50%));transition:transform .45s cubic-bezier(.3,1.4,.4,1)}
+#authModal .auth-tabs::before{content:"";position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:30px;background:linear-gradient(90deg, hsl(51.83deg 90% 60%), hsl(56.56deg 90% 50%));transition:transform .45s cubic-bezier(.3,1.4,.4,1)}
 #authModal .auth-tabs:has(#authTabUp.on)::before{transform:translateX(100%)}
 #authModal .auth-tabs button{position:relative;background:none!important;box-shadow:none;color:#fff!important;border:0;padding:9px}
 
