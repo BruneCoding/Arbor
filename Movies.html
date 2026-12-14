@@ -1000,7 +1000,7 @@ body.in-room.cursors-on #cursorLayer{display:block}
 /* ================= AUTH ================= */
 .auth-tabs{display:flex;background:rgba(20,15,10,.5);border-radius:11px;padding:4px;margin-bottom:22px}
 .auth-tabs button{flex:1;font-size:13.5px;font-weight:500;color:var(--muted);padding:9px;border-radius:8px;transition:all .16s ease}
-.auth-tabs button.on{background:var(--surface-2);color:var(--text);font-weight:600}
+.auth-tabs button.on{background:#f3b414;color:var(--text);font-weight:600}
 .auth-err{font-size:13px;color:var(--accent);min-height:19px;margin:2px 0 12px}
 .auth-submit{width:100%}
 .auth-alt{text-align:center;font-size:13px;color:var(--muted);margin-top:18px}
@@ -1804,14 +1804,25 @@ button.bx-red:active,button.bx-go:active,.btn-play:active,.gbtn:active{transform
 #authModal{overflow-y:auto;align-items:safe center;padding:44px 28px}
 .auth-cards{position:relative;width:min(400px,100%);flex:none}
 .auth-solid,#authModal .modal-card{border-radius:18px;transition:transform .6s cubic-bezier(.2,.9,.25,1.2)}
-.auth-solid{position:absolute;inset:0;background:linear-gradient(90deg,hsl(223,90%,60%),hsl(223,90%,50%));box-shadow:0 6px 16px #0004}
+.auth-solid{    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, hsl(51.83deg 90% 60%), hsl(56.56deg 90% 50%));
+    box-shadow: 0 6px 16px #fff000;
+    opacity: 0.05;}
 #authModal.open .auth-solid{transform:translate(-22px,22px)}
 #authModal .modal-card{position:relative;width:100%;max-height:none;overflow:visible!important;border:0;box-shadow:none;background:linear-gradient(90deg,#fff3,#ffffff0d);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);color:#fff}
 #authModal.open .modal-card{transform:translate(8px,-8px)}
 #authModal .modal-card::before,#authModal .modal-card::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none}
 #authModal .modal-card::before{border:1px solid #fff;-webkit-mask-image:linear-gradient(135deg,#000,#0000 50%);mask-image:linear-gradient(135deg,#000,#0000 50%)}
 #authModal .modal-card::after{border:1px solid hsl(223,90%,60%);-webkit-mask-image:linear-gradient(135deg,#0000 50%,#000);mask-image:linear-gradient(135deg,#0000 50%,#000)}
-#authModal h2{font-family:Marcellus,serif;font-size:27px!important;background:linear-gradient(100deg,#fff 30%,hsl(223,90%,80%),hsl(178,90%,80%));-webkit-background-clip:text;background-clip:text;color:transparent}
+#authModal h2 {
+    font-family: Marcellus, serif;
+    font-size: 27px!important;
+    background: linear-gradient(100deg, #ffffff90 30%, #ffd60099, hsl(178, 90%, 80%));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
 #authModal h2 b{color:inherit!important}
 #authModal .field label,#authModal .hint,#authModal .auth-alt,#authModal .linklike{color:#fffc}
 #authModal .field-input{background:#0004;border-color:#fff3;color:#fff}#authModal .field-input:focus{border-color:hsl(178,90%,80%);box-shadow:0 0 0 3px #9ff3}
@@ -1819,7 +1830,17 @@ button.bx-red:active,button.bx-go:active,.btn-play:active,.gbtn:active{transform
 #authModal .auth-tabs::before{content:"";position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:30px;background:linear-gradient(90deg,hsl(223,90%,60%),hsl(223,90%,50%));transition:transform .45s cubic-bezier(.3,1.4,.4,1)}
 #authModal .auth-tabs:has(#authTabUp.on)::before{transform:translateX(100%)}
 #authModal .auth-tabs button{position:relative;background:none!important;box-shadow:none;color:#fff!important;border:0;padding:9px}
-#authModal .auth-submit{width:100%;justify-content:center;border-radius:30px;background:linear-gradient(90deg,hsl(223,90%,60%),hsl(223,90%,48%))!important;color:#fff!important;transition:transform .15s,filter .15s}
+
+
+  #authModal .auth-submit {
+    width: 100%;
+    justify-content: center;
+    border-radius: 30px;
+    background: linear-gradient(90deg, hsl(45.67deg 90% 60% / 85%), hsl(52.18deg 90% 48% / 75%))!important;
+    color: #fcfcf0 !important;
+    transition: transform .15s, filter .15s;
+}
+  
 #authModal .auth-submit:hover{transform:translateY(-2px);filter:brightness(1.15)}#authModal .auth-submit:active{transform:scale(.96)}
 #authForm.swap>*{animation:authIn .45s both}#authForm.swap>:nth-child(2){animation-delay:.05s}#authForm.swap>:nth-child(3){animation-delay:.1s}#authForm.swap>:nth-child(n+4){animation-delay:.15s}
 @keyframes authIn{from{opacity:0;transform:translateX(22px)}}
