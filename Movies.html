@@ -3513,7 +3513,7 @@ function loadServer(it,vid,pick){
     aniId(it.mal||String(it.key||"").split(":")[1]).then(id=>{
       if(S.watch!==w||w.server!==4||ep!==Math.max(1,+w.episode||1)) return;
       if(!id) return loadServer(it,vid,1);
-      frame.onload=done; frame.src="https://strm.cx/stream/anilist/"+id+"/"+ep;
+      frame.onload=done; frame.src="https://strm.cx/stream/anilist/"+id+"/"+ep+"sub";
     });
   } else frame.src=serverUrl(n,it,vid);
 }
