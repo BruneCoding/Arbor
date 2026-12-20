@@ -3485,7 +3485,7 @@ function serverUrl(n,it,vid){
 }
 function loadServer(it,vid,pick){
   const list=it.type==="anime"?[1,4]:[0,1,2,3,4,5];
-  let n=pick!=null?pick:S.watch.server!=null?S.watch.server:(S.watch.code||S.room?1:list[0]);
+  let n=pick!=null?pick:S.watch.server!=null?S.watch.server:(it.type==="anime"?4:(S.watch.code||S.room?1:list[0]));
   if(!list.includes(n)) n=list[0];
   S.watch.server=n;
   let box=$("#srv");
@@ -3507,7 +3507,7 @@ function loadServer(it,vid,pick){
   },100);
   $("#pvLoading").classList.remove("off");
   frame.onload=done;
-  if(it.type==="anime"&&n===1){
+  if(it.type==="anime"&&n===4){
     const w=S.watch, ep=Math.max(1,+w.episode||1);
     frame.src="about:blank"; frame.onload=null;
     aniId(it.mal||String(it.key||"").split(":")[1]).then(id=>{
