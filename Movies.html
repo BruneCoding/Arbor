@@ -3507,13 +3507,13 @@ function loadServer(it,vid,pick){
   },100);
   $("#pvLoading").classList.remove("off");
   frame.onload=done;
-  if(it.type==="anime"&&n===4){
+  if(it.type==="anime"&&n===1){
     const w=S.watch, ep=Math.max(1,+w.episode||1);
     frame.src="about:blank"; frame.onload=null;
     aniId(it.mal||String(it.key||"").split(":")[1]).then(id=>{
       if(S.watch!==w||w.server!==4||ep!==Math.max(1,+w.episode||1)) return;
       if(!id) return loadServer(it,vid,1);
-      frame.onload=done; frame.src="https://strm.cx/stream/anilist/"+id+"/"+ep+"sub";
+      frame.onload=done; frame.src="https://strm.cx/stream/anilist/"+id+"/"+ep+"/dub";
     });
   } else frame.src=serverUrl(n,it,vid);
 }
